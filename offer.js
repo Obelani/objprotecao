@@ -2,9 +2,9 @@
    LINKS DE CHECKOUT MIVVO — TROQUE AQUI (um único lugar)
    Substitua o '#' pelo link de cada oferta.
    ============================================================ */
-var CHECKOUT_10_00 = '#'; // Plano Básico R$10,00
-var CHECKOUT_19_90 = '#'; // Pacote Completo com desconto R$19,90 (aceitou o popup)
-var CHECKOUT_27_90 = '#'; // Pacote Completo R$27,90 (botões da página + popup de saída)
+var CHECKOUT_10_00 = 'https://app.mivvo.com.br/checkout/01a24211-c6c2-7117-88b3-79d49fd2a123'; // Plano Básico R$10,00
+var CHECKOUT_19_90 = 'https://app.mivvo.com.br/checkout/01a24211-ed0c-73a8-b4a1-39ca8074359b'; // Pacote Completo com desconto R$19,90 (aceitou o popup)
+var CHECKOUT_27_90 = 'https://app.mivvo.com.br/checkout/01a24211-efac-78d0-8fda-ccaaa31ed3d8'; // Pacote Completo R$27,90 (botões da página + popup de saída)
 /* ============================================================ */
 
 (function () {
